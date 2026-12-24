@@ -1,6 +1,6 @@
-# RW5 카시오 워치페이스 한글판
+# RW5 워치페이스 모음
 
-Redmi Watch 5(RW5, 432×514)용 카시오 스타일 워치페이스 2종의 한글판입니다.
+Redmi Watch 5(RW5, 432×514)용 워치페이스 모음입니다. 카시오 스타일 한글판 2종과 추가 워치페이스 6종이 들어 있습니다.
 중국 米坛(BandBBS)에 공개된 원본 워치페이스의 중국어 표시를 한국어로 교체했습니다.
 원본 디자인은 그대로 두고 글자만 교체했습니다.
 
@@ -12,6 +12,18 @@ Redmi Watch 5(RW5, 432×514)용 카시오 스타일 워치페이스 2종의 한�
 | `casio-kr-worldtime-preview.png` | 월드타임 미리보기 이미지 |
 | `casio-kr-lcd-rw5.bin` | 카시오 KR 흑백액정 한글판 (페이스 ID `202612242`) |
 | `casio-kr-lcd-preview.png` | 흑백액정 미리보기 이미지 |
+| `dailybrief-rw5.bin` | Daily Brief (페이스 ID `565111040`) |
+| `dailybrief-preview.png` | Daily Brief 미리보기 이미지 |
+| `casio-rw5-fixed.bin` | Casio RW5 배터리 링 수정본 (페이스 ID `167210081`) |
+| `casio-rw5-fixed-preview.png` | Casio RW5 수정본 미리보기 이미지 |
+| `pl-wf-rw5.bin` | PL_WF_RW5 아날로그 (페이스 ID `500000004`) |
+| `pl-wf-preview.png` | PL_WF_RW5 미리보기 이미지 |
+| `casio-rw5.bin` | CASIO (페이스 ID `167210066`) |
+| `casio-rw5-preview.png` | CASIO 미리보기 이미지 |
+| `pw-rw5.bin` | PW_RW5 아날로그 (페이스 ID `500000003`, 내부 이름 PL_WF_RW5) |
+| `pw-preview.png` | PW_RW5 미리보기 이미지 |
+| `apple-rw5.bin` | Modules (애플워치 스타일, 페이스 ID `465700058`) |
+| `apple-preview.png` | Modules 미리보기 이미지 |
 | `README.md` | 이 문서 |
 
 ---
@@ -86,6 +98,73 @@ Redmi Watch 4용으로 인터넷에서 찾은 Casio WR100M 디자인을 모방�
 - 원본에 있던 QQ 연락처 표기는 제거
 - 새 페이스 ID `202612242` 부여 (원본과 충돌 없이 설치 가능)
 - 그 외 디자인·표시 항목은 원본 그대로
+
+---
+
+## 3. Daily Brief
+
+![Daily Brief 미리보기](dailybrief-preview.png)
+
+- 파일: [`dailybrief-rw5.bin`](dailybrief-rw5.bin)
+- 페이스 ID: `565111040`
+- 표시 항목: 양력 날짜·요일, 음력 월/일, 오전/오후, 시:분, 날씨 아이콘·현재 기온·최고/최저 기온, 강수 확률, 습도, 미세먼지, 자외선, 걸음수, 수면 점수, 배터리 %
+- 설명: 하루 정보를 한 화면에 모아 보여주는 정보형 워치페이스입니다. 이미 한글로 표시됩니다. 메인/AOD 2개 화면 구성입니다.
+
+---
+
+## 4. Casio RW5 (배터리 링 수정본)
+
+![Casio RW5 미리보기](casio-rw5-fixed-preview.png)
+
+- 파일: [`casio-rw5-fixed.bin`](casio-rw5-fixed.bin)
+- 페이스 ID: `167210081`
+- 표시 항목: 배터리 링·배터리 %, 세계지도, 날짜·요일(한글), AM/PM, 시:분:초, 걸음수, 칼로리, 심박수, 날씨 아이콘, 기온
+- 설명: 카시오 WR100M 스타일 디지털 워치페이스입니다. 배터리 링이 잔량과 반대로 움직이던 문제를 고쳐, 배터리가 줄면 회색 칸도 줄어들게 수정한 버전입니다.
+
+---
+
+## 5. PL_WF_RW5
+
+![PL_WF_RW5 미리보기](pl-wf-preview.png)
+
+- 파일: [`pl-wf-rw5.bin`](pl-wf-rw5.bin)
+- 페이스 ID: `500000004`
+- 표시 항목: 아날로그 시·분·초침, 날짜·요일 위젯
+- 설명: 봉황 문양과 서명이 들어간 베이지 톤 아날로그 워치페이스입니다.
+
+---
+
+## 6. CASIO
+
+![CASIO 미리보기](casio-rw5-preview.png)
+
+- 파일: [`casio-rw5.bin`](casio-rw5.bin)
+- 페이스 ID: `167210066`
+- 표시 항목: 아날로그 초 다이얼, 걸음수, 심박수, 칼로리, 요일(한글)·날짜, 배터리 %, 기온·날씨 아이콘, AM/PM, 시:분:초
+- 설명: 카시오 WR100M ILLUMINATOR 스타일 워치페이스입니다. "I want 퇴근!" 문구가 들어 있습니다. 메인/AOD 2개 화면 구성입니다.
+
+---
+
+## 7. PW_RW5
+
+![PW_RW5 미리보기](pw-preview.png)
+
+- 파일: [`pw-rw5.bin`](pw-rw5.bin)
+- 페이스 ID: `500000003` (내부 이름은 PL_WF_RW5)
+- 표시 항목: 아날로그 시·분·초침, 날짜(일) 창
+- 설명: 흰 배경에 금색 봉황 문양과 서명이 들어간 아날로그 워치페이스입니다. 오른쪽에 날짜 창이 있습니다.
+
+---
+
+## 8. Modules (애플워치 스타일)
+
+![Modules 미리보기](apple-preview.png)
+
+- 파일: [`apple-rw5.bin`](apple-rw5.bin)
+- 페이스 ID: `465700058`
+- 표시 항목: 요일·날짜, 달 위상, 시:분, 현재/최고/최저 기온, 날씨, 습도, 바람, AQI(대기질), UVI(자외선), 배터리 링, 수면, 활동 링
+- 설명: 애플워치 모듈러 스타일 정보형 워치페이스입니다. 라벨은 영어(NOW/HUMID./WIND/AQI/UVI)입니다.
+
 
 ---
 
