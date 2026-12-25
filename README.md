@@ -1,6 +1,6 @@
 # RW5 워치페이스 모음
 
-Redmi Watch 5(RW5, 432×514)용 워치페이스 모음입니다. 카시오 스타일 한글판 3종과 추가 워치페이스 6종이 들어 있습니다.
+Redmi Watch 5(RW5, 432×514)용 워치페이스 모음입니다. 워치페이스 12종이 들어 있습니다.
 중국 米坛(BandBBS)에 공개된 원본 워치페이스의 중국어 표시를 한국어로 교체했습니다.
 원본 디자인은 그대로 두고 글자만 교체했습니다.
 
@@ -30,6 +30,8 @@ Redmi Watch 5(RW5, 432×514)용 워치페이스 모음입니다. 카시오 스�
 | `casio-kr-purple-preview.png` | 보라액정 미리보기 이미지 |
 | `rally-kr-card-rw5.bin` | 랠리 KR CARD (페이스 ID `202612260`) |
 | `rally-kr-card-preview.png` | 랠리 KR CARD 미리보기 이미지 |
+| `casio-illuminator-rw5.bin` | 카시오 ILLUMINATOR (페이스 ID `202612240`) |
+| `casio-illuminator-preview.png` | ILLUMINATOR 미리보기 이미지 |
 | `README.md` | 이 문서 |
 
 ---
@@ -284,6 +286,18 @@ REDMI Watch 5 & 6용입니다. 왼쪽이 AOD 화면, 오른쪽이 일반 화면�
 - 점프 동작 페이스 규격으로 패킹: 정의 테이블 연속, 4바이트 정렬, 프리뷰 맨 뒤, 점프 투명 이미지 raw, 헤더 플래그 0
 - 칼로리·심박 카드 하단 진행 바는 장식용 고정 표시입니다.
 - 새 페이스 ID `202612260` 부여, 실기 설치 확인 (2026-12-26 사진), 탭 테스트 미확인 (CARD 코드 후보)
+
+---
+
+## 12. 카시오 ILLUMINATOR
+
+![카시오 ILLUMINATOR](casio-illuminator-preview.png)
+
+- 파일: `casio-illuminator-rw5.bin`
+- 페이스 ID: `202612240`
+- 표시 항목: 날짜·요일, 시간, 배터리 %, 배터리 구간 바, 심박수, 걸음수, 날씨 아이콘·온도, 최고/최저 온도(MAX/MIN), 에너지(Kcal)
+- CASIO MULTI BAND 6 / ALARM CHRONO / ILLUMINATOR 스타일, AOD 없음
+- 날씨 원 안 온도 숫자를 20×30으로 줄여 **-11 같은 음수 3자리도 원 안에** 들어가게 수정 (2026-12-26, 실기 재확인 필요)
 
 ---
 
