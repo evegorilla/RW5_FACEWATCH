@@ -28,6 +28,8 @@ Redmi Watch 5(RW5, 432×514)용 워치페이스 모음입니다. 카시오 스�
 | `casio-gshock-blueyellow-preview.png` | G-Shock 파랑노랑 미리보기 이미지 |
 | `casio-kr-purple-rw5.bin` | 카시오 KR 보라액정 한글판 (페이스 ID `202612244`) |
 | `casio-kr-purple-preview.png` | 보라액정 미리보기 이미지 |
+| `rally-kr-card-rw5.bin` | 랠리 KR CARD (페이스 ID `202612260`) |
+| `rally-kr-card-preview.png` | 랠리 KR CARD 미리보기 이미지 |
 | `README.md` | 이 문서 |
 
 ---
